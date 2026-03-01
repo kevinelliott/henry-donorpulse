@@ -1,0 +1,12 @@
+'use client'
+
+import AuthGate from '@/components/AuthGate'
+import Dashboard from '@/components/Dashboard'
+
+export default function DashboardPage() {
+  return (
+    <AuthGate>
+      {(user, orgId) => <Dashboard user={user} orgId={orgId} />}
+    </AuthGate>
+  )
+}
